@@ -18,7 +18,7 @@ provider "azurerm" {
 }
 
 resource "azurerm_resource_group" "rg" {
-      name     = "rg-a09-lab"
+  name     = "rg-a09-lab"
   location = "Canada Central"
 }
 
